@@ -163,7 +163,7 @@ int Gladiator::getDamage() const {
         }
     }
 
-    return damage * (std::pow(HP_AND_DAMAGE_MULTIPLIER, m_strength));
+    return static_cast<int>(damage * std::pow(HP_AND_DAMAGE_MULTIPLIER, m_strength));
 }
 
 int Gladiator::getArmor() const {
